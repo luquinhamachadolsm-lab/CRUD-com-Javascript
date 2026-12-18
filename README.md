@@ -12,3 +12,5 @@ CRUD feito com Javascript puro
 - **Remover último item:** Exclui o último item da lista.
 - **Remover item por índice:** Exclui um item específico com base em seu índice.
 - **Sair:** Encerra a execução do programa.
+
+Disponível em crudcomjavascriptpuroifmg.netlify.app
